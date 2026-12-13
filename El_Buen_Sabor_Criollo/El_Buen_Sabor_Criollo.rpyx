@@ -42,8 +42,8 @@
 			</IPropertyContainer>
 			</_properties>
 			<_name type="a">El_Buen_Sabor_Criollo</_name>
-			<_modifiedTimeWeak type="a">7.28.2021::17:7:30</_modifiedTimeWeak>
-			<_modifiedTime type="a">7.28.2021::17:7:30</_modifiedTime>
+			<_modifiedTimeWeak type="a">7.28.2021::17:11:56</_modifiedTimeWeak>
+			<_modifiedTime type="a">7.28.2021::17:11:56</_modifiedTime>
 			<_lastID type="a">6</_lastID>
 			<_UserColors type="w">
 				<IRPYRawContainer type="e">
@@ -294,6 +294,62 @@
 							<Metaclasses type="c">
 								<IRPYRawContainer type="e">
 									<IPropertyMetaclass type="e">
+										<_Name type="a">Class</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,34,84,148</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">8</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">109,163,217</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
 										<_Name type="a">Package</_Name>
 										<Properties type="c">
 											<IRPYRawContainer type="e">
@@ -353,8 +409,8 @@
 			</_properties>
 			<_name type="a">Diagrama de Estructura del Proyecto</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.12.2026::15:27:58</_modifiedTime>
-			<_lastModifiedTime type="a">12.12.2026::15:27:58</_lastModifiedTime>
+			<_modifiedTime type="a">7.28.2021::17:12:2</_modifiedTime>
+			<_lastModifiedTime type="a">7.28.2021::17:12:2</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -416,8 +472,8 @@
 				<value>GUID 98bd180f-a1c1-446f-a6aa-efbfb5544cea</value>
 				<value>GUID f6bffdbc-c50b-48c1-97f3-c601ce630aee</value>
 				<value>GUID 9382a8b1-a363-4046-87ef-232a231111f8</value>
-				<value>GUID 921e6230-460d-4a44-b6f2-66276bf0112f</value>
-				<value>GUID 2e7c5cb5-a8c2-431a-afc4-4086bad01d46</value>
+				<value>GUID 21e9deb0-cdd9-425c-b745-6a360dea303f</value>
+				<value>GUID fad38f68-b73f-480a-9cbd-73b40f6b8b4c</value>
 			</AggregatesList>
 		</CGIClassChart>
 		<CGIClass type="e">
@@ -531,7 +587,7 @@
 					<_hm2Class type="a">OMGEElement</_hm2Class>
 					<_hsubsystem type="a">Diagrama de Estructura del Proyecto</_hsubsystem>
 					<_hname type="a">CGIImageData</_hname>
-					<_hid type="a">GUID 921e6230-460d-4a44-b6f2-66276bf0112f</_hid>
+					<_hid type="a">GUID 21e9deb0-cdd9-425c-b745-6a360dea303f</_hid>
 				</IHandle>
 			</m_pImageViewData>
 			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
@@ -590,7 +646,7 @@
 					<_hm2Class type="a">OMGEElement</_hm2Class>
 					<_hsubsystem type="a">Diagrama de Estructura del Proyecto</_hsubsystem>
 					<_hname type="a">CGIImageData</_hname>
-					<_hid type="a">GUID 2e7c5cb5-a8c2-431a-afc4-4086bad01d46</_hid>
+					<_hid type="a">GUID fad38f68-b73f-480a-9cbd-73b40f6b8b4c</_hid>
 				</IHandle>
 			</m_pImageViewData>
 			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
@@ -649,7 +705,7 @@
 			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
 		</CGIPackage>
 		<CGIImageData type="e">
-			<_id type="a">GUID 921e6230-460d-4a44-b6f2-66276bf0112f</_id>
+			<_id type="a">GUID 21e9deb0-cdd9-425c-b745-6a360dea303f</_id>
 			<m_type type="a">0</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
@@ -680,7 +736,7 @@
 			<m_fileModifiedTime type="a">12.1.2026::1:43:3</m_fileModifiedTime>
 		</CGIImageData>
 		<CGIImageData type="e">
-			<_id type="a">GUID 2e7c5cb5-a8c2-431a-afc4-4086bad01d46</_id>
+			<_id type="a">GUID fad38f68-b73f-480a-9cbd-73b40f6b8b4c</_id>
 			<m_type type="a">0</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">

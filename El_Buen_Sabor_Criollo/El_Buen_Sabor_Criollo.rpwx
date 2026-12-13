@@ -74,8 +74,8 @@
 								<_hid type="a">GUID c68852f2-413d-416a-85d7-2040ae4f0812</_hid>
 							</IHandle>
 						</_theDiagram>
-						<_UpLeft type="a">881 421 </_UpLeft>
-						<_DownRight type="a">2725 1511 </_DownRight>
+						<_UpLeft type="a">25 0 </_UpLeft>
+						<_DownRight type="a">2894 1695 </_DownRight>
 						<m_nDiagramIndex type="a">0</m_nDiagramIndex>
 						<m_bIsActiveView type="a">1</m_bIsActiveView>
 					</CGEMdiDiagramParams>
@@ -105,7 +105,7 @@
 							</IHandle>
 						</_theDiagram>
 						<_UpLeft type="a">0 0 </_UpLeft>
-						<_DownRight type="a">2634 1597 </_DownRight>
+						<_DownRight type="a">2800 1698 </_DownRight>
 						<m_nDiagramIndex type="a">2</m_nDiagramIndex>
 						<m_bIsActiveView type="a">0</m_bIsActiveView>
 					</CGEMdiDiagramParams>
