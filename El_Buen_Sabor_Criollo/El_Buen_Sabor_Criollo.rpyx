@@ -42,8 +42,8 @@
 			</IPropertyContainer>
 			</_properties>
 			<_name type="a">El_Buen_Sabor_Criollo</_name>
-			<_modifiedTimeWeak type="a">12.14.2026::4:34:29</_modifiedTimeWeak>
-			<_modifiedTime type="a">12.14.2026::4:54:29</_modifiedTime>
+			<_modifiedTimeWeak type="a">12.14.2026::6:45:48</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.14.2026::7:5:41</_modifiedTime>
 			<_lastID type="a">6</_lastID>
 			<_UserColors type="w">
 				<IRPYRawContainer type="e">
@@ -409,8 +409,8 @@
 			</_properties>
 			<_name type="a">Diagrama de Estructura del Proyecto</_name>
 			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
-			<_modifiedTime type="a">7.28.2021::17:12:2</_modifiedTime>
-			<_lastModifiedTime type="a">7.28.2021::17:12:2</_lastModifiedTime>
+			<_modifiedTime type="a">12.14.2026::6:53:56</_modifiedTime>
+			<_lastModifiedTime type="a">12.14.2026::6:53:56</_lastModifiedTime>
 			<m_hReferencedDiagram type="r">
 				<IHandle type="e">
 				</IHandle>
@@ -472,8 +472,8 @@
 				<value>GUID 98bd180f-a1c1-446f-a6aa-efbfb5544cea</value>
 				<value>GUID f6bffdbc-c50b-48c1-97f3-c601ce630aee</value>
 				<value>GUID 9382a8b1-a363-4046-87ef-232a231111f8</value>
-				<value>GUID 4c3f7dfc-a835-4109-8e3e-71a875bb309c</value>
-				<value>GUID 842e00c3-61d2-4099-8c1b-d031f9a178ac</value>
+				<value>GUID cacca4e8-c305-40aa-9913-d5bd7ba1fd5c</value>
+				<value>GUID b672af43-dd50-4274-b52f-48cea4f59791</value>
 			</AggregatesList>
 		</CGIClassChart>
 		<CGIClass type="e">
@@ -587,7 +587,7 @@
 					<_hm2Class type="a">OMGEElement</_hm2Class>
 					<_hsubsystem type="a">Diagrama de Estructura del Proyecto</_hsubsystem>
 					<_hname type="a">CGIImageData</_hname>
-					<_hid type="a">GUID 4c3f7dfc-a835-4109-8e3e-71a875bb309c</_hid>
+					<_hid type="a">GUID cacca4e8-c305-40aa-9913-d5bd7ba1fd5c</_hid>
 				</IHandle>
 			</m_pImageViewData>
 			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
@@ -646,7 +646,7 @@
 					<_hm2Class type="a">OMGEElement</_hm2Class>
 					<_hsubsystem type="a">Diagrama de Estructura del Proyecto</_hsubsystem>
 					<_hname type="a">CGIImageData</_hname>
-					<_hid type="a">GUID 842e00c3-61d2-4099-8c1b-d031f9a178ac</_hid>
+					<_hid type="a">GUID b672af43-dd50-4274-b52f-48cea4f59791</_hid>
 				</IHandle>
 			</m_pImageViewData>
 			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
@@ -705,7 +705,7 @@
 			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
 		</CGIPackage>
 		<CGIImageData type="e">
-			<_id type="a">GUID 4c3f7dfc-a835-4109-8e3e-71a875bb309c</_id>
+			<_id type="a">GUID cacca4e8-c305-40aa-9913-d5bd7ba1fd5c</_id>
 			<m_type type="a">0</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
@@ -736,7 +736,7 @@
 			<m_fileModifiedTime type="a">1.2.2021::8:13:42</m_fileModifiedTime>
 		</CGIImageData>
 		<CGIImageData type="e">
-			<_id type="a">GUID 842e00c3-61d2-4099-8c1b-d031f9a178ac</_id>
+			<_id type="a">GUID b672af43-dd50-4274-b52f-48cea4f59791</_id>
 			<m_type type="a">0</m_type>
 			<m_pModelObject type="r">
 				<IHandle type="e">
